@@ -1,0 +1,7 @@
+build/cache/
+build/__pycache__/
+build/*.log
+build/qc_sheet.png
+output/*.wav
+output/_mux_*.mp4
+output/*.mp4
